@@ -5,6 +5,17 @@ Permite registrarse, iniciar sesión, explorar y filtrar eventos, reservar entra
 compra y consultar el historial de reservas. Usa el sistema de diseño
 [`app_ui_kit`](https://github.com/JustJaas/app_ui_kit).
 
+<table>
+  <tr>
+    <td width="50%">
+      <video src="https://github.com/user-attachments/assets/99954c5e-377c-4641-bc4c-fe67acb79410" controls width="100%"></video>
+    </td>
+    <td width="50%">
+      <video src="https://github.com/user-attachments/assets/7f127a92-9d8a-4a57-81bd-baedfdc01a80" controls width="100%"></video>
+    </td>
+  </tr>
+</table>
+
 ## Qué incluye
 
 - Registro e inicio de sesión (Supabase Auth, correo y contraseña).
